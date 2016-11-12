@@ -32,5 +32,5 @@ If you are trying to run your code on the quadcopter, connect to the same networ
     2. David asks you to make some changes. Push the requested changes to the same branch as before--the pull request will be updated automatically and David will review it again.
 
 ## Useful links
-[ROS wiki entry on `roslaunch`](http://wiki.ros.org/roslaunch)
-[MAVLink protocol primer](http://api.ning.com/files/i*tFWQTF2R*7Mmw7hksAU-u9IABKNDO9apguOiSOCfvi2znk1tXhur0Bt00jTOldFvob-Sczg3*lDcgChG26QaHZpzEcISM5/MAVLINK_FOR_DUMMIESPart1_v.1.1.pdf)
+- [ROS wiki entry on `roslaunch`](http://wiki.ros.org/roslaunch)
+- [MAVLink protocol primer](http://api.ning.com/files/i*tFWQTF2R*7Mmw7hksAU-u9IABKNDO9apguOiSOCfvi2znk1tXhur0Bt00jTOldFvob-Sczg3*lDcgChG26QaHZpzEcISM5/MAVLINK_FOR_DUMMIESPart1_v.1.1.pdf)
