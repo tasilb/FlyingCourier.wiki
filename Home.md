@@ -1,7 +1,7 @@
 # Flying Courier project manual
 
 ## Development environment
-Recommended: use the available VirtualBox machine that should have everything configured (user: fc, password: fc)
+Recommended: use the [available VirtualBox machine](https://drive.google.com/a/berkeley.edu/file/d/0Bw_0mBWVP4jkeldqc3F3eXdWRlk/view?usp=sharing) that should have everything configured (user: fc, password: fc)
 
 Acceptable: use an equivalent Ubuntu 16.04 setup if you want and are able to configure it
 
