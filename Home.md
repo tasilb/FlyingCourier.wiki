@@ -34,3 +34,4 @@ If you are trying to run your code on the quadcopter, connect to the same networ
 ## Useful links
 - [ROS wiki entry on `roslaunch`](http://wiki.ros.org/roslaunch)
 - [MAVLink protocol primer](http://api.ning.com/files/i*tFWQTF2R*7Mmw7hksAU-u9IABKNDO9apguOiSOCfvi2znk1tXhur0Bt00jTOldFvob-Sczg3*lDcgChG26QaHZpzEcISM5/MAVLINK_FOR_DUMMIESPart1_v.1.1.pdf)
+- [nice graphic on MAVROS topics](https://404warehouse.net/2015/12/20/autopilot-offboard-control-using-mavros-package-on-ros/)
